@@ -1,0 +1,1 @@
+This is a minimal React app. Run `npm install` then `npm start` in /client.
